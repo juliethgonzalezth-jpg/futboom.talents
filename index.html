@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTBOOM | Management with a Mission</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Playfair+Display:italic&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg: #000000;
+            --color-accent: #FF0000;
+            --gradient-primary: linear-gradient(180deg, #D40054 0%, #FF4D00 100%);
+        }
+        body { background-color: var(--color-bg); color: #fff; font-family: 'Inter', sans-serif; }
+        .hero-title { font-weight: 900; font-size: clamp(3rem, 10vw, 8rem); letter-spacing: -0.05em; line-height: 0.85; }
+        .cursive { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 400; }
+        .gradient-text { background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .player-card { border: 1px solid #1a1a1a; transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1); }
+        .player-card:hover { border-color: #D40054; transform: translateY(-8px); background: #050505; }
+        .logo-gradient { background: var(--gradient-primary); }
+        .section-fade { mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent); }
+        .nav-blur { background: rgba(0, 0, 0, 0.8); backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 p-6 flex justify-between items-center nav-blur border-b border-white/5">
+        <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg logo-gradient flex items-center justify-center p-1.5">
+                <svg viewBox="0 0 100 100" fill="white" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 20L58.5 35H41.5L50 20Z" />
+                    <path d="M50 80L41.5 65H58.5L50 80Z" />
+                    <path d="M20 50L35 41.5V58.5L20 50Z" />
+                    <path d="M80 50L65 58.5V41.5L80 50Z" />
+                    <path d="M50 50M42 42L58 58M58 42L42 58" stroke="white" stroke-width="2" />
+                </svg>
+            </div>
+            <span class="font-black text-xl tracking-tighter">FUT<span class="text-red-500">BOOM</span></span>
+        </div>
+        <div class="hidden md:flex gap-10 text-[10px] font-bold uppercase tracking-[0.2em]">
+            <a href="#mission" class="hover:text-red-500 transition-colors">Mission</a>
+            <a href="#players" class="hover:text-red-500 transition-colors">Elite Roster</a>
+            <a href="#services" class="hover:text-red-500 transition-colors">Services</a>
+            <a href="#contact" class="px-5 py-2 bg-white text-black rounded-full hover:bg-red-500 hover:text-white transition-all">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="min-h-screen flex flex-col justify-center px-6 md:px-24 pt-20 relative overflow-hidden">
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-red-600/10 blur-[120px] rounded-full"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-orange-600/10 blur-[120px] rounded-full"></div>
+        
+        <div class="relative z-10">
+            <p class="text-red-500 font-bold tracking-[0.3em] uppercase text-xs mb-6">Established 2026</p>
+            <h1 class="hero-title mb-8">
+                MANAGEMENT<br>
+                WITH A<br>
+                <span class="gradient-text">MISSION.</span>
+            </h1>
+            <div class="flex flex-col md:flex-row md:items-center gap-6">
+                <p class="cursive text-2xl md:text-4xl text-white/60">Train. Evolve. Conquer.</p>
+                <div class="h-px w-20 bg-white/20 hidden md:block"></div>
+                <p class="text-xs uppercase tracking-widest text-white/40 max-w-xs">Empowering the next generation of football elites through high-performance career planning.</p>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-20">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+        </div>
+    </section>
+
+    <!-- Mission -->
+    <section id="mission" class="py-32 px-6 md:px-24 border-y border-white/5">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-xs font-bold uppercase tracking-[0.4em] text-red-500 mb-12">The Philosophy</h2>
+            <p class="text-2xl md:text-4xl font-bold leading-tight mb-12">
+                "We are a new generation of football agency, born global mindset. We drive player growth through a <span class="text-red-500 italic">holistic, high-performance lens</span> where life and career planning meet."
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-left mt-20">
+                <div>
+                    <h4 class="font-black text-3xl mb-4 italic">01</h4>
+                    <p class="text-xs uppercase tracking-widest font-bold mb-4">Empower</p>
+                    <p class="text-white/50 text-sm leading-relaxed">No solo negociamos contratos: impulsamos la nutrición, el cuerpo y la mente del jugador.</p>
+                </div>
+                <div>
+                    <h4 class="font-black text-3xl mb-4 italic">02</h4>
+                    <p class="text-xs uppercase tracking-widest font-bold mb-4">Evolve</p>
+                    <p class="text-white/50 text-sm leading-relaxed">Strategic insight of over a decade in football. We build careers, not just transfers.</p>
+                </div>
+                <div>
+                    <h4 class="font-black text-3xl mb-4 italic">03</h4>
+                    <p class="text-xs uppercase tracking-widest font-bold mb-4">Conquer</p>
+                    <p class="text-white/50 text-sm leading-relaxed">Rooted in Purpose, Built for Impact. From the first touch to the biggest stages.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elite Roster -->
+    <section id="players" class="py-32 px-6 md:px-24">
+        <div class="flex justify-between items-end mb-20">
+            <div>
+                <h2 class="text-xs font-bold uppercase tracking-[0.4em] text-red-500 mb-4">Roster</h2>
+                <h3 class="text-5xl font-black italic tracking-tighter">ELITE PROSPECTS</h3>
+            </div>
+            <p class="hidden md:block text-[10px] uppercase tracking-widest text-white/30 max-w-[200px]">Representing high-potential talent in European and Latin American elite environments.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Player 1: Nico Villa -->
+            <div class="player-card group rounded-xl overflow-hidden bg-zinc-950">
+                <div class="aspect-[3/4] bg-zinc-900 relative overflow-hidden">
+                    <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_35pN35onurEtdZCGFJzygmxvmXS/476ca297-4d81-4716-baaf-8952888057d6.png" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4 px-3 py-1 bg-red-600/90 text-[10px] font-black uppercase rounded-sm">MVV Maastricht</div>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-2xl font-black mb-1">NICOLÁS VILLA</h4>
+                    <p class="text-xs text-red-500 font-bold uppercase tracking-widest mb-4 italic">Hybrid 8/10 Midfielder</p>
+                    <div class="space-y-2 text-[10px] text-white/40 uppercase tracking-widest">
+                        <p class="flex justify-between"><span>G/A</span> <span class="text-white">6G / 11A (11 Matches)</span></p>
+                        <p class="flex justify-between"><span>Foot</span> <span class="text-white">Left</span></p>
+                        <p class="flex justify-between"><span>Age</span> <span class="text-white">2008 (U17)</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Player 2: Juan David Posada -->
+            <div class="player-card group rounded-xl overflow-hidden bg-zinc-950">
+                <div class="aspect-[3/4] bg-zinc-900 relative overflow-hidden">
+                    <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_35pN35onurEtdZCGFJzygmxvmXS/94809030-5567-45ce-b8e1-d8c4b1a23288.png" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4 px-3 py-1 bg-red-600/90 text-[10px] font-black uppercase rounded-sm italic">World Squad Bayern 2026</div>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-2xl font-black mb-1">JUAN DAVID POSADA</h4>
+                    <p class="text-xs text-red-500 font-bold uppercase tracking-widest mb-4 italic">Right-footed Fullback</p>
+                    <div class="space-y-2 text-[10px] text-white/40 uppercase tracking-widest">
+                        <p class="flex justify-between"><span>Role</span> <span class="text-white">Team Captain / Leader</span></p>
+                        <p class="flex justify-between"><span>Status</span> <span class="text-white">High Potential</span></p>
+                        <p class="flex justify-between"><span>Env</span> <span class="text-white">FC Bayern (2026)</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Player 3: Juan Vergara -->
+            <div class="player-card group rounded-xl overflow-hidden bg-zinc-950">
+                <div class="aspect-[3/4] bg-zinc-900 relative overflow-hidden">
+                    <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_35pN35onurEtdZCGFJzygmxvmXS/ab91c7fe-36d6-49b0-83ce-2ce4da84e21a_resize.jpg" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 opacity-60 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute top-4 right-4 px-3 py-1 bg-red-600/90 text-[10px] font-black uppercase rounded-sm">Atl. Nacional</div>
+                </div>
+                <div class="p-8">
+                    <h4 class="text-2xl font-black mb-1">JUAN VERGARA</h4>
+                    <p class="text-xs text-red-500 font-bold uppercase tracking-widest mb-4 italic">Left-footed Fullback</p>
+                    <div class="space-y-2 text-[10px] text-white/40 uppercase tracking-widest">
+                        <p class="flex justify-between"><span>Level</span> <span class="text-white">U20 Academy</span></p>
+                        <p class="flex justify-between"><span>Ambi</span> <span class="text-white">Full Ambidextrous</span></p>
+                        <p class="flex justify-between"><span>Foot</span> <span class="text-white">Left (Primary)</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Methodology -->
+    <section id="services" class="py-32 px-6 md:px-24 bg-[#050505]">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <img src="https://d2ol7oe51mr4n9.cloudfront.net/user_35pN35onurEtdZCGFJzygmxvmXS/ad7c8429-bc37-4486-a561-475af081f8c7.png" class="rounded-2xl opacity-40 grayscale">
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <h2 class="hero-title opacity-10 text-white pointer-events-none">METHOD</h2>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-xs font-bold uppercase tracking-[0.4em] text-red-500 mb-8 italic">Management</h2>
+                <h3 class="text-6xl font-black mb-10 leading-tight">TRANSFORMING<br>THE GAME.</h3>
+                <ul class="space-y-8">
+                    <li class="flex items-start gap-4">
+                        <div class="w-6 h-6 rounded-full border border-red-500 flex-shrink-0 flex items-center justify-center text-[10px] font-bold">1</div>
+                        <div>
+                            <h5 class="font-bold uppercase tracking-widest text-sm mb-2">High-Performance Nutrition</h5>
+                            <p class="text-white/40 text-xs">Optimizing fueling strategies for peak athletic output.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="w-6 h-6 rounded-full border border-red-500 flex-shrink-0 flex items-center justify-center text-[10px] font-bold">2</div>
+                        <div>
+                            <h5 class="font-bold uppercase tracking-widest text-sm mb-2">Cognitive Training</h5>
+                            <p class="text-white/40 text-xs">Mental fortitude and game intelligence development.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="w-6 h-6 rounded-full border border-red-500 flex-shrink-0 flex items-center justify-center text-[10px] font-bold">3</div>
+                        <div>
+                            <h5 class="font-bold uppercase tracking-widest text-sm mb-2">Strategic Career Planning</h5>
+                            <p class="text-white/40 text-xs">Decade-plus insight into global transfer markets and pathways.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-24 px-6 md:px-24 border-t border-white/5 text-center">
+        <div class="w-16 h-16 rounded-xl logo-gradient flex items-center justify-center p-3 mx-auto mb-10">
+            <svg viewBox="0 0 100 100" fill="white" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 20L58.5 35H41.5L50 20Z" />
+                <path d="M50 80L41.5 65H58.5L50 80Z" />
+                <path d="M20 50L35 41.5V58.5L20 50Z" />
+                <path d="M80 50L65 58.5V41.5L80 50Z" />
+            </svg>
+        </div>
+        <h2 class="text-4xl md:text-7xl font-black mb-12">READY TO <span class="gradient-text">EVOLVE?</span></h2>
+        <a href="mailto:info@futboom.football" class="text-xl md:text-2xl font-bold underline decoration-red-500 underline-offset-8 hover:text-red-500 transition-all">info@futboom.football</a>
+        
+        <div class="mt-32 flex flex-col md:flex-row justify-between items-center gap-10 border-t border-white/5 pt-10 text-[10px] font-bold uppercase tracking-widest text-white/20">
+            <p>© 2026 FUTBOOM MANAGEMENT. ALL RIGHTS RESERVED.</p>
+            <div class="flex gap-10">
+                <a href="#" class="hover:text-white">Instagram</a>
+                <a href="#" class="hover:text-white">LinkedIn</a>
+                <a href="#" class="hover:text-white">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
